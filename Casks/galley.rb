@@ -1,6 +1,6 @@
 cask "galley" do
-  version "0.10"
-  sha256 "be59307ac3449b4b17b232464adda0a2b2bedaf000c42ac35c949ad03e47ecbb"
+  version "0.11"
+  sha256 "832100d71ae274cdfff5235cb68cf516c010bd9da404894aad568d7eb7de6f76"
 
   url "https://github.com/munepi/Galley/releases/download/v#{version}/GalleyPDF_#{version}.dmg"
   name "Galley"
